@@ -40,3 +40,39 @@ On simulated data, the lowest achievable mean squared error is known exactly: 9/
 | 1.4 | 1.8–2.0 | 3 | 4–4.5 |
 
 The true relationship is curved and wavy, so flexible methods came closest.
+
+## Limitations
+
+- **The kNN credit model was tuned on the test data.** The report calls the k = 17–25 comparison cross-validation, but the code scores each option on the test set. The table above uses the report's final figures, which match k = 21, not the selected k = 25 (0.750). The difference is small and does not change the ranking.
+- **Data was prepared before splitting.** Scaling, removing correlated variables and removing about 3,300 clients with extreme values used the whole credit dataset, so results may be slightly optimistic and may not hold for unusual clients.
+- **Sensitivity is not consistent in report 1.** In the cross-validation tables for kNN and random forest, "Sens" refers to non-defaulters. In the test results it refers to defaulters, as above.
+- **The credit model is not ready for production**, despite the report's conclusion. It would first need fairness checks, since it uses sex, education and marital status.
+
+## Running the reports
+
+You need [R](https://www.r-project.org/) and, ideally, RStudio. PDF output also needs LaTeX, for example through the `tinytex` package.
+
+```r
+install.packages(c(
+  "rmarkdown", "knitr", "readxl", "dplyr", "caret", "pROC", "glmnet",
+  "randomForest", "corrplot", "ggplot2", "reshape2", "class", "FNN",
+  "rpart", "rpart.plot", "ROCR", "dslabs", "mlbench"
+))
+
+rmarkdown::render("reports/02_high_dimensional_knn_theory.Rmd", output_format = "html_document")
+```
+
+Report 1 trains several random forests with cross-validation, so it takes much longer.
+
+Create a `data/` folder for the datasets, which are not included:
+
+| File | Source |
+|---|---|
+| `default_of_credit_card_clients.xls` | [UCI repository](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients); rename the download to match |
+| `prostate-cancer-1.csv`, `leukemia-data-1.csv`, `colon-cancer-1.csv`, `spam-classification-1.csv` | Provided with the course |
+
+The MNIST, DNA and breast cancer data come from R packages.
+
+## Author
+
+Joseph Forson
