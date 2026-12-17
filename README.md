@@ -1,67 +1,10 @@
-# Statistical Machine Learning Projects
+# Statistical machine learning in R
 
-This repository contains two Statistical Machine Learning (SML) projects developed as part of coursework and self-study.  
-The work combines **theoretical foundations**, **data analysis**, and **empirical evaluation** of learning algorithms.
+Two coursework reports in **statistical machine learning**, combining theory with experiments: predicting credit card default, recognising handwritten digits, and studying what happens when a dataset has far more variables than observations.
 
----
+| Report | Topics |
+|---|---|
+| [1. Credit default, digits and dimensionality](reports/01_credit_default_and_dimensionality.Rmd) | Full modelling workflow on 30,000 credit card clients, MNIST digits, six datasets compared by dimensionality, regression simulation |
+| [2. High-dimensional data and kNN theory](reports/02_high_dimensional_knn_theory.Rmd) | Prostate cancer gene expression, overfitting, repeated holdout testing, k-nearest neighbours (kNN) theory, proof about training and test error |
 
-## 📘 Project 1: Credit Card Default Prediction
-
-This project focuses on predicting whether a credit card client will default on their next payment using real-world financial data.
-
-### Key aspects
-- Dataset: Taiwan Credit Card Default dataset (UCI ML Repository)
-- Problem type: **Binary classification**
-- Strong emphasis on **probability estimation** rather than only class labels
-
-### Methods used
-- Logistic Regression (baseline and ridge-regularised)
-- k-Nearest Neighbours (kNN)
-- Random Forest
-
-### Core components
-- Data cleaning, scaling, and feature selection
-- Handling class imbalance
-- Cross-validation and hyperparameter tuning
-- Model comparison using ROC–AUC, accuracy, sensitivity, and specificity
-- Statistical interpretation and deployment considerations
-
-### Key takeaway
-Nonlinear models (Random Forest) outperform linear models, highlighting the importance of interaction effects in credit-risk prediction.
-
----
-
-## 📗 Project 2: High-Dimensional Learning & kNN Theory
-
-This project explores **high-dimensional statistical learning** and the behavior of learning algorithms under different data regimes.
-
-### Part A: High-Dimensional Prostate Cancer Data
-- Dataset with **p ≫ n** (500 predictors, 79 samples)
-- Gene expression measurements
-- Analysis includes:
-  - Univariate screening (Kruskal–Wallis test)
-  - Correlation and eigendecomposition
-  - kNN classifiers with different k
-  - Classification trees with varying pruning levels
-  - ROC analysis and stochastic holdout evaluation
-  - Bias–variance tradeoff interpretation
-
-### Part B: kNN Theory and Regression
-- Mathematical interpretation of kNN classifiers
-- Connection between kNN classification and posterior probability estimation
-- Regression simulation with known Bayes optimal function
-- Comparison of kNN, linear regression, polynomial regression, and regression trees
-- Empirical validation of Bayes risk
-
-### Key takeaway
-In high-dimensional settings, flexible models may overfit, and proper resampling-based evaluation is essential for reliable conclusions.
-
----
-
-## 🛠️ Tools & Libraries
-- R, RMarkdown
-- caret, glmnet, randomForest
-- class, rpart, ROCR, pROC
-- ggplot2
-
----
+Video summaries: [report 1](https://youtu.be/7jR8PZ4wd2g) · [report 2](https://youtu.be/rsSzXyZlePY)
