@@ -1,0 +1,11 @@
+# datasets are downloaded separately
+data/
+
+# R and R Markdown output
+.Rhistory
+.RData
+.Rproj.user/
+*_files/
+*_cache/
+reports/*.html
+reports/*.pdf

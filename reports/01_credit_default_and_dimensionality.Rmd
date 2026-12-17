@@ -70,7 +70,7 @@ library(readxl)
 library(dplyr)
 
 #  Data read
-data <- read_excel("default_of_credit_card_clients.xls", skip = 1)
+data <- read_excel("../data/default_of_credit_card_clients.xls", skip = 1)
 
 # Drop the ID col
 data <- data %>%
@@ -1996,7 +1996,7 @@ Many predictors share correlations above **0.70**, indicating moderate to strong
 
 ### Spam dataset
 ```{r,results='hide', message=FALSE,warning=FALSE}
-spam <- read.csv("spam-classification-1.csv")
+spam <- read.csv("../data/spam-classification-1.csv")
 
 str(spam)
 head(spam)
@@ -2122,7 +2122,7 @@ This indicates that the predictors behave **nearly independently**.
 ### Leukemia dataset
  
 ```{r,results='hide', message=FALSE,warning=FALSE}
-leukemia <- read.csv("leukemia-data-1.csv")
+leukemia <- read.csv("../data/leukemia-data-1.csv")
 str(leukemia)
 head(leukemia)
 
@@ -2262,7 +2262,7 @@ Even though these are random these **genes often co-express due to shared pathwa
 
 ## Prostate dataset
 ```{r,results='hide', message=FALSE,warning=FALSE}
-prostate <- read.csv("prostate-cancer-1.csv")
+prostate <- read.csv("../data/prostate-cancer-1.csv")
 str(prostate)
 head(prostate)
 
@@ -2375,7 +2375,7 @@ we conclude that **multicollinearity is severe**.
 ### Colon Cancer dataset
 
 ```{r,results='hide', message=FALSE,warning=FALSE}
-colon <- read.csv("colon-cancer-1.csv")
+colon <- read.csv("../data/colon-cancer-1.csv")
 str(colon)
 head(colon)
 

@@ -24,7 +24,7 @@ library(rpart.plot)
 library(ROCR)
 
 # Load dataset
-prostate <- read.csv("prostate-cancer-1.csv")
+prostate <- read.csv("../data/prostate-cancer-1.csv")
 
 # Dimensions 
 dim(prostate)
