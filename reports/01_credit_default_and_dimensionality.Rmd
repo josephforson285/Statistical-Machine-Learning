@@ -1681,7 +1681,7 @@ Both models performed similarly, with sharp rises, indicating good separation be
 -   **1NN (k=1)**: 0.9922
 -   **27NN (k=27)**: 0.9839
 
-The **1NN (k=1)** model has a higher AUC, indicating it performs better in distinguishing between the two classes. However, both models gives excellent performance with AUC values close to 1.5
+The **1NN (k=1)** model has a higher AUC, indicating it performs better in distinguishing between the two classes. However, both models gives excellent performance with AUC values close to 1
 
 ## Error Visualization
 
